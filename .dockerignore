@@ -18,10 +18,7 @@ dags/
 frontend/
 client/
 aws/
-tests/
-plugins/
 .astro/
 README.md
-airflow_settings.yaml
 packages.txt
 Dockerfile.astro
