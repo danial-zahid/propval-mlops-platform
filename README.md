@@ -92,10 +92,12 @@ python include/ml/evaluate.py \
 
 ### Launch Airflow via Astro CLI (Docker Mode)
 
-> Note: Keep `Dockerfile.astro` copied as `Dockerfile` when running Astro in Docker mode, or pass a compose override pointing to `Dockerfile.astro`.
+Because the repository root `Dockerfile` packages the Milestone 2 FastAPI backend, Astro Runtime 3.0-11 (Airflow 3 + Python 3.12, matching the pinned starter ML dependencies) is defined in `Dockerfile.astro` with its own `Dockerfile.astro.dockerignore`. Build and launch the Astro Airflow Docker stack directly without modifying `Dockerfile`:
 
 ```bash
-astro dev start --no-browser
+docker build -f Dockerfile.astro -t propval-astro:3.0 .
+astro dev parse -i propval-astro:3.0
+astro dev start -i propval-astro:3.0 --no-browser
 ```
 
 ### Launch Airflow Standalone (Linux / WSL2)

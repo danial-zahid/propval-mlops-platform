@@ -1,4 +1,4 @@
-# PropVal Analytics — Pinned Project Dependencies
+# PropVal Analytics — Pinned Project Dependencies (Compatible with Python 3.12 & Astro Runtime 3.0-11)
 # Core ML (Starter Kit & Airflow DAGs)
 numpy==2.1.3
 pandas==2.2.3
@@ -6,13 +6,13 @@ scikit-learn==1.9.1
 joblib==1.6.0
 
 # Milestone 2 — FastAPI Local Serving, Frontend, and Test Client
-fastapi==0.165.2
-uvicorn==0.55.0
-pydantic==2.14.4
-python-dotenv==1.2.4
+fastapi==0.116.1
+uvicorn==0.34.2
+pydantic==2.11.4
+python-dotenv==1.1.0
 streamlit==1.68.0
-httpx==0.29.0
-requests==2.34.2
+httpx==0.27.0
+requests==2.32.4
 
 # Milestone 3 — AWS SDK
 boto3==1.44.19

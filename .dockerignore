@@ -12,6 +12,7 @@ data/*.csv
 artifacts/archive/
 artifacts/candidates/
 artifacts/predictions/
+artifacts/sagemaker_model/
 artifacts/prediction_log.jsonl
 dags/
 frontend/

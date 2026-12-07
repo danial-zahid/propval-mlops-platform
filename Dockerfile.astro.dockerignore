@@ -1,0 +1,15 @@
+.git
+.venv
+venv
+__pycache__
+*.pyc
+.pytest_cache
+.env
+*.pem
+frontend/
+client/
+aws/
+artifacts/archive/
+artifacts/candidates/
+artifacts/predictions/
+artifacts/sagemaker_model/

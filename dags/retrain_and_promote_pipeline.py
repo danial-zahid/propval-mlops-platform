@@ -18,7 +18,12 @@ from pathlib import Path
 from typing import Any, Dict
 
 import pandas as pd
-from airflow.sdk import TriggerRule, dag, task
+from airflow.sdk import dag, task
+
+try:
+    from airflow.sdk import TriggerRule
+except ImportError:
+    from airflow.utils.trigger_rule import TriggerRule
 
 from include.ml.evaluate import evaluate_model
 from include.ml.preprocess import validate_dataframe
