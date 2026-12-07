@@ -1,0 +1,35 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# Environment & credentials (never commit secrets or keys)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.aws/
+
+# Raw datasets & generated model/prediction artifacts (keep .gitkeep)
+data/*.csv
+!data/.gitkeep
+artifacts/*
+!artifacts/.gitkeep
+
+# Astro / Airflow local runtime state
+airflow.db
+airflow.cfg
+webserver_config.py
+logs/
+standalone_admin_password.txt
+.astro/config.yaml.lock
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
