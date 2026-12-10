@@ -183,7 +183,7 @@ def predict_fn(input_data: pd.DataFrame, model: Pipeline) -> List[float]:
 
 def output_fn(prediction: List[float], response_content_type: str = "application/json") -> str:
     """Serialize predictions as JSON matching FastAPI's SageMaker client expectations."""
-    if not response_content_type.startswith("application/json"):
+    if response_content_type not in ("application/json", "*/*") and not response_content_type.startswith("application/json"):
         raise ValueError(f"Unsupported accept content type: {response_content_type}")
 
     body: Dict[str, Any] = {
@@ -216,7 +216,8 @@ def parse_args() -> argparse.Namespace:
         default=42,
         help="Random seed (default: 42).",
     )
-    return parser.parse_args()
+    args, _ = parser.parse_known_args()
+    return args
 
 
 if __name__ == "__main__":
